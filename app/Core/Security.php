@@ -37,8 +37,16 @@ final class Security
 
     public static function clientIp(): string
     {
-        $ip = $_SERVER['REMOTE_ADDR'] ?? '127.0.0.1';
-        return substr($ip, 0, 45);
+        $remote = (string) ($_SERVER['REMOTE_ADDR'] ?? '127.0.0.1');
+        $trusted = (array) (app_config('security.trusted_proxies') ?? []);
+        if ($remote !== '' && in_array($remote, $trusted, true) && !empty($_SERVER['HTTP_X_FORWARDED_FOR'])) {
+            $parts = explode(',', (string) $_SERVER['HTTP_X_FORWARDED_FOR']);
+            $candidate = trim($parts[0]);
+            if (filter_var($candidate, FILTER_VALIDATE_IP)) {
+                return substr($candidate, 0, 45);
+            }
+        }
+        return substr($remote, 0, 45);
     }
 
     public static function privacyIpHash(): string

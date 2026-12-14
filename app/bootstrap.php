@@ -26,7 +26,7 @@ if (PHP_SAPI !== 'cli' && session_status() === PHP_SESSION_NONE) {
         'path' => $config['base_url'] !== '' ? $config['base_url'] : '/',
         'httponly' => true,
         'samesite' => 'Lax',
-        'secure' => (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off'),
+        'secure' => (bool) ($config['is_https'] ?? false),
     ]);
     session_name('UNAB_DSPACE_SID');
     session_start();
