@@ -1,0 +1,9 @@
+# Logs y archivos temporales del entorno
+/storage/logs/*.log
+/storage/assetstore/*
+!/storage/assetstore/.gitkeep
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak

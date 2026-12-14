@@ -1,0 +1,1446 @@
+%PDF-1.4
+%ту╧╙
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 6306 >>
+stream
+0.043 0.145 0.271 rg
+0 742 595 100 re f
+1 1 1 rg
+BT
+/F2 16 Tf
+1 0 0 1 48 800 Tm
+(Manual de Usuario y Administracion Ч UNaB Digital) Tj
+/F1 10 Tf
+1 0 0 1 48 780 Tm
+(Repositorio Institucional DSpace 10.x + CRIS | Guia Integral por Roles, ABM y CSV) Tj
+/F1 9 Tf
+1 0 0 1 48 762 Tm
+(Universidad Nacional Guillermo Brown \(UNaB\) | Repositorio DSpace 10.x + CRIS | Edicion 2026) Tj
+ET
+0 0 0 rg
+0.043 0.145 0.271 rg
+BT
+/F2 13 Tf
+1 0 0 1 48.0 706 Tm
+(1. Introduccion a UNaB Digital \(DSpace 10.x + CRIS\)) Tj
+ET
+0.114 0.388 0.722 RG
+1.0 w
+48 697 m 547 697 l S
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 683 Tm
+(UNaB Digital es el Repositorio Institucional de Acceso Abierto de la Universidad) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 670 Tm
+(Nacional Guillermo Brown \(UNaB\). Replica la arquitectura funcional de DSpace 10.x) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 657 Tm
+(\(incluyendo el modulo CRIS de investigacion actual\) sobre HTML5, CSS3, JavaScript) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 644 Tm
+(vanilla, PHP 8.5 y MariaDB/MySQL en XAMPP.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 626 Tm
+(- Captura, preserva, indexa y difunde tesis, trabajos finales integradores, articulos) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 613 Tm
+(  cientificos, datasets, perfiles de investigadores y proyectos acreditados de la) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 600 Tm
+(  UNaB.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 587 Tm
+(- Seguridad alineada con OWASP Top 10: consultas preparadas PDO, hashing Argon2id,) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 574 Tm
+(  tokens CSRF en todos los formularios POST, cabeceras CSP estrictas, validacion MIME) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 561 Tm
+(  real \(finfo\), limitacion de intentos de login y almacenamiento protegido en) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 548 Tm
+(  storage/assetstore/.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 535 Tm
+(- Interoperabilidad internacional: metadatos Dublin Core Calificado, identificadores) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 522 Tm
+(  persistentes Handle \(123456789/xxx\), citas automaticas \(APA 7, IEEE, MLA, BibTeX,) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 509 Tm
+(  RIS\) y cosecha OAI-PMH 2.0 \(/oai\).) Tj
+ET
+0.043 0.145 0.271 rg
+BT
+/F2 13 Tf
+1 0 0 1 48.0 484 Tm
+(2. Instalacion en XAMPP y Scripts SQL \(Demo vs. Produccion\)) Tj
+ET
+0.114 0.388 0.722 RG
+1.0 w
+48 475 m 547 475 l S
+0.114 0.388 0.722 rg
+BT
+/F2 11 Tf
+1 0 0 1 48.0 457 Tm
+(2.1 Instalacion con datos de demostracion UNaB) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 441 Tm
+(Asegurese de tener activos Apache y MariaDB/MySQL en XAMPP y la base de datos) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 428 Tm
+("biblioteca" creada \(usuario root sin contrasena\). Ejecute el instalador por linea de) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 415 Tm
+(comandos:) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 397 Tm
+(C:\\xampp\\php\\php.exe bin/install.php) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 386 Tm
+(URL local: http://localhost/biblioteca/) Tj
+ET
+0.114 0.388 0.722 rg
+BT
+/F2 11 Tf
+1 0 0 1 48.0 366 Tm
+(2.2 Reinicio limpio a produccion \(Solo usuario Administrador\)) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 350 Tm
+(Cuando desee borrar los datos de prueba e iniciar la operacion real con un unico usuario) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 337 Tm
+(administrador, ejecute cualquiera de estas dos opciones:) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 319 Tm
+(Opcion A \(SQL puro\):) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 308 Tm
+(C:\\xampp\\mysql\\bin\\mysql.exe -u root biblioteca < database/reset_only_admin.sql) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 297 Tm
+(Opcion B \(CLI PHP que ademas limpia archivos fisicos de storage/assetstore\):) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 286 Tm
+(C:\\xampp\\php\\php.exe bin/reset_only_admin.php) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 275 Tm
+(Credencial unica inicial: admin@unab.edu.ar / AdminUNaB2026!) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 259 Tm
+(El script reset_only_admin.sql conserva los 8 grupos base de DSpace, los 28 campos) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 246 Tm
+(Dublin Core/CRIS, las 23 Unidades Academicas/Carreras UNaB, los 12 Organismos) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 233 Tm
+(Financiadores y oculta automaticamente el cuadro de cuentas de prueba en /login) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 220 Tm
+(\(show_demo_accounts = 0\).) Tj
+ET
+0.043 0.145 0.271 rg
+BT
+/F2 13 Tf
+1 0 0 1 48.0 194 Tm
+(3. Guia de Consulta Publica y Descubrimiento) Tj
+ET
+0.114 0.388 0.722 RG
+1.0 w
+48 185 m 547 185 l S
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 171 Tm
+(- Comunidades y Colecciones \(/communities\): Arbol jerarquico expandible de) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 158 Tm
+(  Departamentos -> Subcomunidades -> Colecciones con conteo acumulado en tiempo real.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 145 Tm
+(- Descubrir \(/search\): Busqueda FULLTEXT en MariaDB con facetas dinamicas laterales) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 132 Tm
+(  \(Autor, Materia, Tipo, Ano, Estado de Acceso, Idioma\) y constructor avanzado por) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 119 Tm
+(  campo.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 106 Tm
+(- Navegar A-Z \(/browse\): Indices alfabeticos y cronologicos por Titulo, Autor, Fecha y) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 93 Tm
+(  Materia.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 80 Tm
+(- Vista de Item \(/handle/123456789/xxx\): Vista Simple y Vista Completa \(?view=full\),) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 67 Tm
+(  visor PDF integrado, verificador SHA-256 visible, boton Copiar Handle, generador de) Tj
+ET
+0.82 0.86 0.90 RG
+0.6 w
+48 42 m 547 42 l S
+0.35 0.42 0.50 rg
+BT
+/F1 8 Tf
+1 0 0 1 48 28 Tm
+(Universidad Nacional Guillermo Brown \(UNaB\) Ч Mitre 1399 \(Adrogue\) / Quinta Rocca \(Burzaco\)) Tj
+ET
+0.35 0.42 0.50 rg
+BT
+/F2 8 Tf
+1 0 0 1 485 28 Tm
+(Pagina 1 de 5) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 6534 >>
+stream
+0.043 0.145 0.271 rg
+BT
+/F2 8 Tf
+1 0 0 1 48 814 Tm
+(UNaB Digital Ч Manual Completo de Usuario y Administracion \(DSpace 10.x\)) Tj
+ET
+0.82 0.86 0.90 RG
+0.6 w
+48 806 m 547 806 l S
+0 0 0 rg
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 786 Tm
+(  citas \(APA/IEEE/MLA/BibTeX/RIS\) y relaciones CRIS.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 773 Tm
+(- CRIS UNaB \(/cris\) y Estadisticas \(/statistics\): Directorio de Investigadores \(ORCID\)) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 760 Tm
+(  y Proyectos CyT, junto con graficos mensuales de vistas y descargas.) Tj
+ET
+0.043 0.145 0.271 rg
+BT
+/F2 13 Tf
+1 0 0 1 48.0 735 Tm
+(4. Perfiles de Usuario, Rol Inicial y Matriz de Permisos) Tj
+ET
+0.114 0.388 0.722 RG
+1.0 w
+48 726 m 547 726 l S
+0.114 0.388 0.722 rg
+BT
+/F2 11 Tf
+1 0 0 1 48.0 708 Tm
+(4.1 Que rol recibe un usuario nuevo al registrarse?) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 692 Tm
+(Todo usuario que se registra en /register \(eligiendo obligatoriamente su Departamento o) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 679 Tm
+(Carrera desde la lista oficial controlada\) recibe automaticamente los grupos) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 666 Tm
+("authenticated" y "submitters" \(Perfil: Estudiante / Autor UNaB\). Por principio de) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 653 Tm
+(minimo privilegio nunca recibe permisos de revision, auditoria ni administracion) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 640 Tm
+(automaticamente.) Tj
+ET
+0.114 0.388 0.722 rg
+BT
+/F2 11 Tf
+1 0 0 1 48.0 618 Tm
+(4.2 Como se asignan los demas roles?) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 602 Tm
+(Un Administrador ingresa a Admin -> EPersons y Grupos \(/admin/users\), edita al usuario) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 589 Tm
+(\(o importa un CSV\) y utiliza los botones rapidos de perfil o las casillas de grupos:) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 571 Tm
+(- Visitante Anonimo \(anonymous\): Lee metadatos y descarga archivos en Acceso Abierto.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 558 Tm
+(- Estudiante / Autor UNaB \(authenticated, submitters\): Accede a archivos Comunidad) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 545 Tm
+(  UNaB y deposita trabajos mediante el Asistente de 4 pasos \(sujetos a revision) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 532 Tm
+(  editorial\).) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 519 Tm
+(- Docente Investigador CRIS \(+ investigadores_cris\): Todo lo anterior + creacion) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 506 Tm
+(  directa de su Perfil Person \(ORCID\) y Proyectos Project en Mi DSpace.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 493 Tm
+(- Revisor Academico \(+ reviewers\): Paso 1 del flujo editorial. Reclama tareas del) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 480 Tm
+(  pool, verifica pertinencia academica, aprueba hacia Paso 2 o devuelve al autor.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 467 Tm
+(- Bibliotecario / Editor \(+ reviewers, metadata_editors\): Pasos 2 y 3. Cura metadatos) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 454 Tm
+(  Dublin Core y politicas inline en Paso 2 y aprueba la publicacion final con) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 441 Tm
+(  asignacion de Handle en Paso 3.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 428 Tm
+(- Auditor Institucional \(authenticated, auditores\): Acceso de solo lectura a) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 415 Tm
+(  /auditoria para revisar audit_logs, workflow_logs, integridad SHA-256 y exportar) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 402 Tm
+(  reportes CSV.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 389 Tm
+(- Administrador General \(administrators + is_admin=1\): Gobierno total de jerarquias,) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 376 Tm
+(  carreras, financiadores, items, usuarios, registros, lotes CSV, curacion y) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 363 Tm
+(  configuracion.) Tj
+ET
+0.043 0.145 0.271 rg
+BT
+/F2 13 Tf
+1 0 0 1 48.0 338 Tm
+(5. Instructivo del Estudiante / Autor \(Publicar, Embargar y) Tj
+ET
+0.043 0.145 0.271 rg
+BT
+/F2 13 Tf
+1 0 0 1 48.0 321 Tm
+(Solicitar Copia\)) Tj
+ET
+0.114 0.388 0.722 RG
+1.0 w
+48 312 m 547 312 l S
+0.114 0.388 0.722 rg
+BT
+/F2 11 Tf
+1 0 0 1 48.0 294 Tm
+(5.1 Como publicar un trabajo en 4 pasos \(/submit\)) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 278 Tm
+(- Paso 0 Ч Seleccionar Coleccion \(/submit\): Elija la coleccion UNaB correspondiente) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 265 Tm
+(  a su carrera o departamento.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 252 Tm
+(- Paso 1 Ч Metadatos Dublin Core: Complete Titulo, Autores \(uno por linea como) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 239 Tm
+(  Apellido, Nombre\), Directores, Fecha, Tipo documental, Idioma, Palabras clave,) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 226 Tm
+(  Resumen, Organismo Financiador \(lista controlada\) y opcionalmente vincule un) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 213 Tm
+(  Investigador o Proyecto CRIS.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 200 Tm
+(- Paso 1 \(Opcional\) Ч Configurar Embargo o Acceso Campus: En Politica de Acceso) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 187 Tm
+(  elija Acceso Abierto, Embargo Temporal \(indicando fecha fin YYYY-MM-DD\) o Solo) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 174 Tm
+(  Comunidad UNaB.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 161 Tm
+(- Paso 2 Ч Archivos \(Bitstreams\): Suba el PDF principal en el bundle ORIGINAL y, si) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 148 Tm
+(  desea, una portada en THUMBNAIL. El sistema calcula automaticamente la suma SHA-256.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 135 Tm
+(- Pasos 3 y 4 Ч Licencia y Deposito: Lea y acepte la Licencia de Distribucion No) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 122 Tm
+(  Exclusiva UNaB \(que genera license.txt en el bundle LICENSE\) y pulse Depositar) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 109 Tm
+(  definitivamente.) Tj
+ET
+0.82 0.86 0.90 RG
+0.6 w
+48 42 m 547 42 l S
+0.35 0.42 0.50 rg
+BT
+/F1 8 Tf
+1 0 0 1 48 28 Tm
+(Universidad Nacional Guillermo Brown \(UNaB\) Ч Mitre 1399 \(Adrogue\) / Quinta Rocca \(Burzaco\)) Tj
+ET
+0.35 0.42 0.50 rg
+BT
+/F2 8 Tf
+1 0 0 1 485 28 Tm
+(Pagina 2 de 5) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 6783 >>
+stream
+0.043 0.145 0.271 rg
+BT
+/F2 8 Tf
+1 0 0 1 48 814 Tm
+(UNaB Digital Ч Manual Completo de Usuario y Administracion \(DSpace 10.x\)) Tj
+ET
+0.82 0.86 0.90 RG
+0.6 w
+48 806 m 547 806 l S
+0 0 0 rg
+0.114 0.388 0.722 rg
+BT
+/F2 11 Tf
+1 0 0 1 48.0 786 Tm
+(5.2 Solicitud de Copia \(Request a Copy\) y Correcciones) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 770 Tm
+(Si un envio es devuelto por un revisor, regresara a "Mis Borradores \(Workspace\)" en Mi) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 757 Tm
+(DSpace con el comentario visible para que lo corrija y reenvie. Si un documento) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 744 Tm
+(publicado tiene embargo temporal o acceso restringido, los lectores veran el boton) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 731 Tm
+("Solicitar copia", y el autor podra aprobar o rechazar cada pedido desde Mi DSpace.) Tj
+ET
+0.043 0.145 0.271 rg
+BT
+/F2 13 Tf
+1 0 0 1 48.0 705 Tm
+(6. Instructivo del Docente Investigador CRIS) Tj
+ET
+0.114 0.388 0.722 RG
+1.0 w
+48 696 m 547 696 l S
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 682 Tm
+(Los docentes e investigadores incluidos en el grupo investigadores_cris visualizan en Mi) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 669 Tm
+(DSpace el bloque "Modulo Docente Investigador CRIS \(DSpace 10.x\)". Desde alli pueden:) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 651 Tm
+(- Publicar su Perfil de Investigador \(Entidad Person\): ingresando nombre academico,) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 638 Tm
+(  ORCID, lineas de investigacion y seleccionando su Unidad / Afiliacion desde la lista) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 625 Tm
+(  controlada UNaB.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 612 Tm
+(- Registrar un Proyecto de Investigacion \(Entidad Project\): indicando nombre, codigo) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 599 Tm
+(  \(ej. UNAB-CYT-2026-02\), Organismo Financiador de la lista controlada oficial \(UNaB,) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 586 Tm
+(  CONICET, FONCyT, CIC, etc.\) y Estado de ejecucion.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 573 Tm
+(- Vincular automaticamente tesis y articulos a dichos perfiles y proyectos durante el) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 560 Tm
+(  Paso 1 del Asistente de Envio.) Tj
+ET
+0.043 0.145 0.271 rg
+BT
+/F2 13 Tf
+1 0 0 1 48.0 535 Tm
+(7. Instructivo del Revisor \(Paso 1\) y Bibliotecario / Editor) Tj
+ET
+0.043 0.145 0.271 rg
+BT
+/F2 13 Tf
+1 0 0 1 48.0 518 Tm
+(\(Pasos 2 y 3\)) Tj
+ET
+0.114 0.388 0.722 RG
+1.0 w
+48 509 m 547 509 l S
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 495 Tm
+(- Pool de Tareas Compartido: En Mi DSpace -> Pool de Tareas Pendientes, el revisor o) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 482 Tm
+(  bibliotecario pulsa "Reclamar tarea" para tomar exclusividad del envio \(o "Devolver) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 469 Tm
+(  al pool" si no puede atenderlo\).) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 456 Tm
+(- Paso 1 \(Revisor Academico\): Verifica el PDF y contenido. Pulsa "Aprobar paso ->") Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 443 Tm
+(  para enviarlo al Paso 2, o escribe un motivo y pulsa "Devolver al autor".) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 430 Tm
+(- Paso 2 \(Bibliotecario / Editor\): Despliega el formulario inline de Curacion de) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 417 Tm
+(  Metadatos para normalizar titulo, autores, materias, fecha, tipo, resumen y) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 404 Tm
+(  politicas de embargo antes de aprobar al Paso 3.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 391 Tm
+(- Paso 3 \(Aprobacion Final\): Al pulsar "Aprobar y Publicar", el sistema asigna el) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 378 Tm
+(  Handle permanente \(123456789/xxx\), registra dc.date.accessioned, dc.identifier.uri y) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 365 Tm
+(  publica la obra en Discovery y OAI-PMH.) Tj
+ET
+0.043 0.145 0.271 rg
+BT
+/F2 13 Tf
+1 0 0 1 48.0 340 Tm
+(8. Ejemplo Practico Completo con Todos los Perfiles) Tj
+ET
+0.114 0.388 0.722 RG
+1.0 w
+48 331 m 547 331 l S
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 317 Tm
+(Escenario real: Publicacion de la tesis de grado "Modelos de Machine Learning para) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 304 Tm
+(Transporte Publico en Almirante Brown":) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 286 Tm
+(- 1\) Tomas Gomez \(Estudiante\) se registra eligiendo "Licenciatura en Ciencias de) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 273 Tm
+(  Datos" -> obtiene rol submitters. En /submit sube su tesis con embargo opcional o) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 260 Tm
+(  acceso abierto y acepta la licencia UNaB.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 247 Tm
+(- 2\) Dr. Carlos Mendez \(Revisor Paso 1\) reclama la tarea en Mi DSpace, detecta que) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 234 Tm
+(  faltan palabras clave y pulsa "Devolver al autor". Tomas ve la observacion en su) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 221 Tm
+(  borrador, corrige y reenvia; Mendez aprueba Paso 1.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 208 Tm
+(- 3\) Mg. Lucia Fernandez \(Bibliotecaria Pasos 2 y 3\) reclama en Paso 2, estandariza) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 195 Tm
+(  los descriptores de materias, aprueba a Paso 3 y luego pulsa "Aprobar y Publicar" ->) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 182 Tm
+(  se genera el Handle 123456789/125.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 169 Tm
+(- 4\) Si la obra tuviera embargo hasta 2027-06-30, un investigador externo solicita) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 156 Tm
+(  copia en /items/{id}/request-copy y el autor la aprueba en Mi DSpace.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 143 Tm
+(- 5\) Martin Quiroga \(Auditor\) ingresa a /auditoria y verifica en modo solo lectura) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 130 Tm
+(  toda la secuencia en workflow_logs, audit_logs y el estado SHA-256 "ok" del PDF.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 117 Tm
+(- 6\) Mariana Villanueva \(Admin\) gestiona usuarios, carreras, financiadores y) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 104 Tm
+(  exportaciones/importaciones CSV desde /admin.) Tj
+ET
+0.82 0.86 0.90 RG
+0.6 w
+48 42 m 547 42 l S
+0.35 0.42 0.50 rg
+BT
+/F1 8 Tf
+1 0 0 1 48 28 Tm
+(Universidad Nacional Guillermo Brown \(UNaB\) Ч Mitre 1399 \(Adrogue\) / Quinta Rocca \(Burzaco\)) Tj
+ET
+0.35 0.42 0.50 rg
+BT
+/F2 8 Tf
+1 0 0 1 485 28 Tm
+(Pagina 3 de 5) Tj
+ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 7125 >>
+stream
+0.043 0.145 0.271 rg
+BT
+/F2 8 Tf
+1 0 0 1 48 814 Tm
+(UNaB Digital Ч Manual Completo de Usuario y Administracion \(DSpace 10.x\)) Tj
+ET
+0.82 0.86 0.90 RG
+0.6 w
+48 806 m 547 806 l S
+0 0 0 rg
+0.043 0.145 0.271 rg
+BT
+/F2 13 Tf
+1 0 0 1 48.0 786 Tm
+(9. Instructivo del Auditor Institucional \(/auditoria\)) Tj
+ET
+0.114 0.388 0.722 RG
+1.0 w
+48 777 m 547 777 l S
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 763 Tm
+(El perfil Auditor \(grupo auditores\) accede a /auditoria desde la barra superior. Es un) Tj
+ET
+0.080 0.140 0.200 rg
+BT
+/F1 10 Tf
+1 0 0 1 48.0 750 Tm
+(rol estricto de solo lectura:) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 732 Tm
+(- Supervisa los ultimos eventos de audit_logs \(inicios de sesion, intentos fallidos,) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 719 Tm
+(  cambios de configuracion, ediciones de usuarios, retiros, expurgos e importaciones) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 706 Tm
+(  CSV\) con filtro por accion.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 693 Tm
+(- Inspecciona workflow_logs para verificar que ningun documento omitio las etapas de) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 680 Tm
+(  control editorial.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 667 Tm
+(- Revisa el tablero de Integridad SHA-256 \(Fixity\) para detectar archivos faltantes o) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 654 Tm
+(  alterados.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 641 Tm
+(- Descarga el reporte oficial en formato CSV UTF-8 mediante el boton "Exportar Reporte) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 628 Tm
+(  Auditoria CSV" \(/auditoria/export-csv\).) Tj
+ET
+0.043 0.145 0.271 rg
+BT
+/F2 13 Tf
+1 0 0 1 48.0 603 Tm
+(10. Manual Completo del Administrador \(/admin\) y Carga) Tj
+ET
+0.043 0.145 0.271 rg
+BT
+/F2 13 Tf
+1 0 0 1 48.0 586 Tm
+(Masiva CSV) Tj
+ET
+0.114 0.388 0.722 RG
+1.0 w
+48 577 m 547 577 l S
+0.114 0.388 0.722 rg
+BT
+/F2 11 Tf
+1 0 0 1 48.0 559 Tm
+(10.1 Menu por Menu de la Consola de Administracion) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 543 Tm
+(- Resumen \(/admin\): KPIs del repositorio y tarjeta "Configuracion de Seguridad y) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 530 Tm
+(  Acceso" para mostrar u ocultar la tabla de cuentas de prueba en /login.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 517 Tm
+(- Comunidades y Colecciones \(/admin/hierarchy\): Alta, Edicion \(nombre, padre, orden,) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 504 Tm
+(  licencia, entidad, flujo 3 pasos vs. directo, acceso\), Baja \(si esta vacia\) e) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 491 Tm
+(  Import/Export CSV.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 478 Tm
+(- Unidades y Carreras \(/admin/academic-units\): Catalogo controlado que alimenta) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 465 Tm
+(  /register, /profile y afiliaciones CRIS. Renombrar actualiza en cascada a usuarios y) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 452 Tm
+(  perfiles.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 439 Tm
+(- Financiadores CRIS \(/admin/funders\): Catalogo controlado de organismos financiadores) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 426 Tm
+(  \(UNaB, CONICET, FONCyT, etc.\). Renombrar actualiza proyectos y becas existentes.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 413 Tm
+(- Items y Politicas \(/admin/items\): Filtro, ajuste rapido de acceso/embargo, "Editar) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 400 Tm
+(  completo" \(/admin/items/{id}/edit para Dublin Core, mover coleccion, bitstreams\),) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 387 Tm
+(  Mapear colecciones, Retirar/Restituir \(tombstone\) y Expurgar \(borrado definitivo\).) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 374 Tm
+(- EPersons y Grupos \(/admin/users\): Alta, Edicion, cambio de clave, presets de roles,) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 361 Tm
+(  bloqueo/activacion, eliminacion y ABM de Grupos personalizados.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 348 Tm
+(- Metadatos y Autoridades \(/admin/registries\): Alta, Edicion y Baja de campos Dublin) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 335 Tm
+(  Core/CRIS y de Autoridades Controladas.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 322 Tm
+(- Lotes CSV \(/admin/batch\): Centro integral para exportar, descargar plantillas e) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 309 Tm
+(  importar las 9 entidades del sistema.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 296 Tm
+(- Curacion y Auditoria \(/admin/curation\): Ejecucion de Fixity Checker SHA-256,) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 283 Tm
+(  reconstruccion de indice Discovery y consulta de audit_logs.) Tj
+ET
+0.114 0.388 0.722 rg
+BT
+/F2 11 Tf
+1 0 0 1 48.0 262 Tm
+(10.2 Columnas CSV para Importar/Exportar cada ABM \(Delimitador , o ;\)) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 246 Tm
+(communities:) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 235 Tm
+(id,handle,parent_handle_or_name,name,short_description,introductory_text,copyrig) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 224 Tm
+(ht_text,sort_order) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 213 Tm
+(collections:) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 202 Tm
+(id,handle,community_handle_or_name,name,short_description,introductory_text,lice) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 191 Tm
+(nse_text,default_entity_type,workflow_enabled,default_access) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 180 Tm
+(academic_units: id,unit_type,name,code,parent_department,is_active,sort_order) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 169 Tm
+(funders: id,agency_scope,name,acronym,is_active,sort_order) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 158 Tm
+(epersons:) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 147 Tm
+(id,email,first_name,last_name,department,orcid,phone,can_log_in,is_admin,groups,) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 136 Tm
+(password \(usar || en groups\)) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 125 Tm
+(groups: id,slug,name,description,is_system) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 114 Tm
+(metadata_fields: id,schema,element,qualifier,scope_note) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 103 Tm
+(authorities: id,authority_type,canonical_value,external_id) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 92 Tm
+(items:) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 81 Tm
+(id,handle,collection,entity_type,access_level,dc.title,dc.contributor.author,dc.) Tj
+ET
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 70 Tm
+(contributor.advisor,dc.date.issued,dc.type,dc.subject,dc.language.iso,dc.publish) Tj
+ET
+0.82 0.86 0.90 RG
+0.6 w
+48 42 m 547 42 l S
+0.35 0.42 0.50 rg
+BT
+/F1 8 Tf
+1 0 0 1 48 28 Tm
+(Universidad Nacional Guillermo Brown \(UNaB\) Ч Mitre 1399 \(Adrogue\) / Quinta Rocca \(Burzaco\)) Tj
+ET
+0.35 0.42 0.50 rg
+BT
+/F2 8 Tf
+1 0 0 1 485 28 Tm
+(Pagina 4 de 5) Tj
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 1619 >>
+stream
+0.043 0.145 0.271 rg
+BT
+/F2 8 Tf
+1 0 0 1 48 814 Tm
+(UNaB Digital Ч Manual Completo de Usuario y Administracion \(DSpace 10.x\)) Tj
+ET
+0.82 0.86 0.90 RG
+0.6 w
+48 806 m 547 806 l S
+0 0 0 rg
+0.150 0.220 0.320 rg
+BT
+/F3 8 Tf
+1 0 0 1 58.0 786 Tm
+(er,dc.rights,dc.description.abstract \(usar || para multiples\)) Tj
+ET
+0.114 0.388 0.722 rg
+BT
+/F2 11 Tf
+1 0 0 1 48.0 766 Tm
+(10.3 Preguntas Frecuentes \(FAQ\) Rapidas) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 750 Tm
+(- Diferencia entre Retirar y Expurgar: Retirar oculta el item de busquedas pero) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 737 Tm
+(  conserva el Handle con aviso legal \(reversible\); Expurgar elimina el registro y sus) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 724 Tm
+(  archivos fisicos para siempre.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 711 Tm
+(- Cosecha OAI-PMH 2.0: Disponible en /oai \(Identify, ListMetadataFormats, ListSets,) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 698 Tm
+(  ListIdentifiers, ListRecords, GetRecord\) y en /oai-explorer.) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 685 Tm
+(- Vencimiento automatico de embargos: PolicyService compara embargo_until contra la) Tj
+ET
+0.120 0.180 0.250 rg
+BT
+/F1 9 Tf
+1 0 0 1 56.0 672 Tm
+(  fecha actual y libera la descarga automaticamente al cumplirse el plazo.) Tj
+ET
+0.82 0.86 0.90 RG
+0.6 w
+48 42 m 547 42 l S
+0.35 0.42 0.50 rg
+BT
+/F1 8 Tf
+1 0 0 1 48 28 Tm
+(Universidad Nacional Guillermo Brown \(UNaB\) Ч Mitre 1399 \(Adrogue\) / Quinta Rocca \(Burzaco\)) Tj
+ET
+0.35 0.42 0.50 rg
+BT
+/F2 8 Tf
+1 0 0 1 485 28 Tm
+(Pagina 5 de 5) Tj
+ET
+endstream
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000148 00000 n 
+0000000245 00000 n 
+0000000347 00000 n 
+0000000442 00000 n 
+0000000588 00000 n 
+0000006945 00000 n 
+0000007091 00000 n 
+0000013676 00000 n 
+0000013824 00000 n 
+0000020659 00000 n 
+0000020807 00000 n 
+0000027984 00000 n 
+0000028132 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R >>
+startxref
+29803
+%%EOF
